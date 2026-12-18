@@ -1,262 +1,228 @@
-![Oʻzbek tili A1 — Uzbek A1 Trainer](docs/readme-v11/banner.svg)
+![Oʻzbek tili A1 — learn Uzbek with English explanations](docs/readme-v11/cover.jpg)
 
-<p align="center"><strong>Learn a little. Practise a lot. Make Uzbek part of your day.</strong></p>
-
-<p align="center"><a href="https://github.com/abdulloh-io/Uzbek-A1-Trainer/releases">Download</a> · <a href="#whats-new-in-v11">What’s new</a> · <a href="#guided-a1-lessons">40 guided lessons</a> · <a href="#author--licensing">Licensing</a></p>
-
-![40 guided lessons · 160 examples · 320 new exercises · v1.1](docs/readme-v11/numbers.svg)
+<p align="center"><strong>Your first words. Your first conversation. Your next step in Uzbek.</strong></p>
+<p align="center"><strong>v1.1</strong> · English interface · Local learning content · Windows / Android / Browser</p>
+<p align="center"><a href="https://github.com/abdulloh-io/Uzbek-A1-Trainer/releases"><strong>Download the trainer →</strong></a> · <a href="#whats-new-in-v11">What’s new</a> · <a href="#start-your-first-session">Start learning</a> · <a href="#author--licenses">Licenses</a></p>
 
 # Oʻzbek tili A1
 
-### Learn Uzbek from scratch — with English explanations
+How do you introduce yourself in Uzbek? Ask for a price? Understand a simple reply without reading the translation?
 
-**Uzbek A1 Trainer · v1.1**  
-By [abdulloh-io](https://github.com/abdulloh-io)
+**Oʻzbek tili A1** brings beginner learning activities together in one place: learn the sounds, explore everyday words, work through grammar, listen to dialogues and put what you learn into practice.
 
-A beginner-friendly Uzbek learning trainer with vocabulary, grammar, listening, dialogues, interactive practice and an A1 mock exam. Study at your own pace, revisit difficult topics and keep your progress on your device.
+The **interface and explanations are in English**. Uzbek is the language you learn. Take the suggested study path or open a topic you need today.
 
-**English interface · Uzbek learning content · Offline study · Windows & browser**
+Created by **[abdulloh-io](https://github.com/abdulloh-io)**.
 
-[Get started](#get-started) · [New in v1.1](#whats-new-in-v11) · [Course](#explore-the-course) · [Guided lessons](#guided-a1-lessons) · [Exam](#a1-mock-exam) · [Licenses](#author--licensing)
-
----
+![40 guided lessons · 160 translated examples · 320 new exercises · version 1.1](docs/readme-v11/numbers.svg)
 
 ## What’s new in v1.1
 
-**More guided learning. Smoother practice.**
+### A new place to learn step by step
 
-- **40 new Guided A1 lessons:** 20 conversation topics and 20 grammar topics, separate from the original Grammar section.
-- **160 Uzbek examples** with English translations.
-- **320 new exercises:** 160 multiple-choice questions and 160 typed-answer tasks.
-- **Answers, short explanations and a final result** in every guided lesson.
-- **Fixed progression to the next question** after checking or revealing an answer in Practice, including Writing practice.
-- **Corrections to selected answers and wording** in the existing material.
+**Guided A1 lessons** adds **40 short lessons**: 20 everyday conversation topics and 20 grammar topics. Each combines a short explanation, translated examples and two kinds of exercises.
 
-> These are the changes in the updated **v1.1** package. The new guided lessons are short, do not include new audio recordings and have not yet received confirmed teacher review. See [Known limitations](#known-limitations).
+That means **160 examples and 320 new exercises**, with answers, short explanations and an end-of-lesson result.
 
-## Get started
+### Less friction when practising
 
-Find available downloads on the [Releases page](https://github.com/abdulloh-io/Uzbek-A1-Trainer/releases).
+Progression to the next question after checking or revealing an answer has been fixed in Practice, including **Writing practice**. Selected answers and prompts have also been corrected.
 
-### Windows — updated v1.1 package
+> The original **15-topic Grammar section** is still there. Guided A1 lessons is an additional section, not a replacement.
 
-1. Download the updated Windows ZIP and **extract the entire archive**.
-2. Keep `OzbekA1.exe`, the `app` folder and the accompanying libraries together.
-3. Run **`OzbekA1.exe`**.
+## Take a look inside
 
-Do not launch the application from inside the ZIP or move only the executable to another folder.
+![Trainer home screen: navigation, progress cards and learning activities](docs/readme-v11/home.png)
 
-| File | Purpose |
+*One starting point for alphabet study, vocabulary, grammar, listening and exam practice. The screenshots show the actual application; your progress will look different.*
+
+## Start your first session
+
+You do not have to explore every section on day one. Try this:
+
+1. **Open Alphabet.** Listen to a few sounds and repeat them aloud.
+2. **Choose an introductory lesson.** Read the examples before answering.
+3. **Try a short practice activity.** Check the explanation, not just the score.
+4. **Listen to a dialogue.** Hide the English text when you are ready.
+5. **Come back tomorrow.** My progress helps you see your activity over time.
+
+Already familiar with Uzbek spelling? Start with a conversation topic or use the Study plan to find your next step.
+
+![Alphabet → Guided lessons → Practice → Mock exam](docs/readme-v11/journey.svg)
+
+## A learning plan, not a guessing game
+
+The **Study plan** organises the course into **14 lessons**, connecting goals, grammar, vocabulary, practice and listening or video activities.
+
+![Study plan with lesson cards and a continue button](docs/readme-v11/study-plan.png)
+
+Start with greetings and introductions, then move on to topics such as plurals, possession, cases, questions and tenses. The plan gives you a route through the material rather than a list of unrelated exercises.
+
+The application estimates **60–80 hours**. Use that as a planning guide, not a promise: your pace and learning outcomes will vary.
+
+## What happens in a Guided A1 lesson?
+
+**Read → notice the pattern → choose → write → review.**
+
+| Step | What you do |
 | :--- | :--- |
-| `OzbekA1.exe` | Windows application launcher |
-| `app/` | Application HTML, audio and other resources |
-| `Microsoft.Web.WebView2.Core.dll` | WebView2 dependency |
-| `Microsoft.Web.WebView2.WinForms.dll` | WebView2 dependency |
-| `WebView2Loader.dll` | WebView2 loader |
-| `ZAPUSTIT-trenazher.vbs` | Additional launcher |
-| `ZAPUSTIT-vo-ves-ekran.vbs` | Full-screen launcher |
-| `app.ico` | Application icon |
+| Understand | Read a short English explanation of the topic. |
+| See it in use | Study **4 Uzbek examples** with English translations. |
+| Recognise | Answer **4 multiple-choice questions**. |
+| Produce | Complete **4 typed-answer tasks**. |
+| Review | Check answers and short explanations, then see your result. |
 
-### Desktop browser
-
-Open **`app/index.html`** from the extracted package. Keep the application folder intact so its local resources can load.
-
-### Android
-
-The repository also contains an Android APK, `Ozbek-A1-Trainer.apk`. Install APKs only from a source you trust.
-
-> **Version note:** the updated package described here is the Windows v1.1 build. Availability of an APK in the repository does not confirm that it includes the v1.1 changes.
-
-### Offline or online?
-
-The local learning content is intended for offline use when the required resources are included in the package. **YouTube videos require internet access.**
-
-![Application home screen](docs/readme-v11/home.png)
-
-## Explore the course
-
-| Section | What you will find |
-| :--- | :--- |
-| **Home** | Shortcuts to learning and the exam, with an overview of progress. |
-| **Study plan** | A learning path with **14 lessons**. The app estimates **60–80 hours**; this is a planning estimate, not a verified learning outcome. |
-| **Alphabet** | **30 displayed units**, pronunciation guidance and listening. |
-| **Vocabulary** | Words across **24 topics**, with tap-to-listen audio. |
-| **Grammar** | The original **15 grammar topics**, with explanations, tables and exercises. |
-| **Guided A1 lessons — new** | **40 short lessons**, **160 examples** and **320 exercises**. |
-| **Practice** | **14 sets and 156 questions**, covering several exercise formats. |
-| **Dialogues** | Line-by-line listening, with an option to hide the English text. |
-| **Phrasebook** | Useful everyday expressions with audio. |
-| **Audio lessons** | Listening activities with explanations and comprehension tasks. |
-| **Video · Ibrat Farzandlari** | **50 videos** through an embedded YouTube player. Internet required. |
-| **A1 Exam** | A practice exam covering listening, reading, grammar, writing and speaking. |
-| **My progress** | XP, study streaks, results and exam attempts stored locally. |
-
-## Guided A1 lessons
-
-**A new section in v1.1 — separate from the original Grammar section.**
-
-Each of the 40 lessons includes:
-
-1. A short explanation in English.
-2. **4 Uzbek examples** with English translations.
-3. **4 multiple-choice questions**.
-4. **4 typed-answer exercises**.
-5. Answers and brief explanations.
-6. A result after completion.
-
-**Total: 160 examples + 320 exercises.**
+These are short lessons for focused practice. You can use them alongside the original Grammar, Vocabulary and Practice sections.
 
 <details>
-<summary><strong>20 conversation topics</strong></summary>
+<summary><strong>Explore the 20 conversation topics</strong></summary>
 
-| # | Uzbek | English |
-| :--- | :--- | :--- |
-| 1 | O‘zini tanishtirish | Introducing yourself |
-| 2 | Mening oilam | My family |
-| 3 | Uy hayvonlari | Pets |
-| 4 | Kasblar | Professions |
-| 5 | Davlatlar va shaharlar | Countries and cities |
-| 6 | Kundalik odatlar | Daily routines |
-| 7 | Mening uyim | My home |
-| 8 | Ranglar | Colours |
-| 9 | Hafta kunlari | Days of the week |
-| 10 | Kiyimlar | Clothes |
-| 11 | Tana a’zolari | Body parts |
-| 12 | Ob-havo | Weather |
-| 13 | Transport | Transport |
-| 14 | Vaqt | Time |
-| 15 | Oziq-ovqat | Food and drinks |
-| 16 | Oylar va fasllar | Months and seasons |
-| 17 | Sog‘liq | Health |
-| 18 | Mening do‘stim | My friend |
-| 19 | Xobbi va bo‘sh vaqt | Hobbies and free time |
-| 20 | Dam olish kuni | A day off |
+| Topic | Meaning |
+| :--- | :--- |
+| O‘zini tanishtirish | Introducing yourself |
+| Mening oilam | My family |
+| Uy hayvonlari | Pets |
+| Kasblar | Professions |
+| Davlatlar va shaharlar | Countries and cities |
+| Kundalik odatlar | Daily routines |
+| Mening uyim | My home |
+| Ranglar | Colours |
+| Hafta kunlari | Days of the week |
+| Kiyimlar | Clothes |
+| Tana a’zolari | Body parts |
+| Ob-havo | Weather |
+| Transport | Transport |
+| Vaqt | Time |
+| Oziq-ovqat | Food and drinks |
+| Oylar va fasllar | Months and seasons |
+| Sog‘liq | Health |
+| Mening do‘stim | My friend |
+| Xobbi va bo‘sh vaqt | Hobbies and free time |
+| Dam olish kuni | A day off |
 
 </details>
 
 <details>
-<summary><strong>20 grammar topics</strong></summary>
+<summary><strong>Explore the 20 grammar topics</strong></summary>
 
-| # | Uzbek | English |
-| :--- | :--- | :--- |
-| 1 | O‘zbek alifbosi | Uzbek alphabet |
-| 2 | Kishilik olmoshlari | Personal pronouns |
-| 3 | Otlarning birlik va ko‘plik shakllari | Singular and plural nouns |
-| 4 | Ko‘rsatish olmoshlari | Demonstrative pronouns |
-| 5 | Ot kesim va shaxs-son qo‘shimchalari | Nominal predicates and personal endings |
-| 6 | Bor va yo‘q so‘zlari | Expressing existence and absence |
-| 7 | Egalik qo‘shimchalari | Possessive suffixes |
-| 8 | Sifatlar | Adjectives |
-| 9 | Sonlar | Numbers |
-| 10 | Hozirgi zamon | Present tense |
-| 11 | O‘tgan zamon | Past tense |
-| 12 | Kelasi zamon | Future tense |
-| 13 | Istak gaplar | Expressing wishes |
-| 14 | Inkor gaplar | Negative sentences |
-| 15 | Buyruq va iltimos gaplar | Commands and requests |
-| 16 | Sodda gaplar | Simple sentences |
-| 17 | Qo‘shma gaplar | Connecting simple sentences |
-| 18 | Tushum va qaratqich kelishigi | Accusative and genitive cases |
-| 19 | Jo‘nalish va o‘rin-payt kelishigi | Dative and locative cases |
-| 20 | Chiqish kelishigi | Ablative case |
+1. Uzbek alphabet.
+2. Personal pronouns.
+3. Singular and plural nouns.
+4. Demonstrative pronouns.
+5. Nominal predicates and personal endings.
+6. Expressing existence and absence with **bor / yo‘q**.
+7. Possessive suffixes.
+8. Adjectives.
+9. Numbers.
+10. Present tense.
+11. Past tense.
+12. Future tense.
+13. Expressing wishes.
+14. Negative sentences.
+15. Commands and requests.
+16. Simple sentences.
+17. Connecting simple sentences.
+18. Accusative and genitive cases.
+19. Dative and locative cases.
+20. Ablative case.
 
 </details>
 
-> Typed answers are checked against predefined accepted variants. A different, linguistically correct answer may still be rejected. The new lessons currently have no new audio recordings.
+> **A useful heads-up:** typed answers are matched against predefined variants, so a different correct answer may not be accepted. The new lessons have no new audio recordings and have not yet received confirmed teacher review.
 
-## Practice
+## Choose how you want to practise
 
-The original practice section contains **156 questions across 14 sets**. Formats include:
+| If you want to… | Open… | What is there |
+| :--- | :--- | :--- |
+| Get comfortable with Uzbek spelling | **Alphabet** | 30 displayed units with pronunciation and listening. |
+| Build everyday vocabulary | **Vocabulary** | 24 topics, with words you can tap to hear. |
+| Understand a language pattern | **Grammar** | 15 original topics with rules, tables and exercises. |
+| Follow a short, structured lesson | **Guided A1 lessons** | 40 lessons with examples, choice questions and typed answers. |
+| Check what you remember | **Practice** | 156 questions across 14 sets. |
+| Listen to everyday exchanges | **Dialogues** | Line-by-line playback and a hideable English translation. |
+| Find a useful expression | **Phrasebook** | Everyday phrases with audio. |
+| Focus on listening | **Audio lessons** | Explanations and listening activities. |
+| Learn through video | **Video · Ibrat Farzandlari** | 50 embedded YouTube videos; internet required. |
+| Try a longer challenge | **A1 Exam** | Listening, reading, grammar, writing and speaking practice. |
 
-- Multiple choice.
-- Missing-word input.
-- Sentence building.
-- Matching.
-- True or false.
-- Translation.
+Practice includes multiple choice, missing words, sentence building, matching, true/false and translation. The **156 original questions** are separate from the **320 new Guided lesson exercises**.
 
-**Fixed in v1.1:** moving to the next question after checking or revealing an answer, including in Writing practice. Selected answers and prompts have also been corrected.
+## One minute of Uzbek: at the market
 
-## One minute of Uzbek
+**You:** Bu qancha turadi?  
+**Seller:** O‘n ming so‘m.
 
-**Bu qancha turadi?**  
-Can you guess what **qancha** means?
+What do you think **qancha** means?
 
 <details>
-<summary><strong>Reveal the translation</strong></summary>
+<summary><strong>Reveal the translation and try one more sentence</strong></summary>
 
-**Bu qancha turadi?** — How much does this cost?
+**Bu qancha turadi?** — How much does this cost?  
+**O‘n ming so‘m.** — Ten thousand soums.
 
-**Qancha** means “how much”. Try replacing **bu** (“this”) with **bir kilo olma** (“a kilo of apples”):
+**Qancha** means “how much”. Replace **bu** (“this”) with **bir kilo olma** (“a kilo of apples”):
 
 **Bir kilo olma qancha turadi?** — How much does a kilo of apples cost?
 
+Say the question aloud, then imagine answering it without looking at the translation.
+
 </details>
 
-Use **Dialogues** to practise listening one line at a time, then hide the English text and try answering aloud.
+That is a useful way to approach the trainer: **read it, hear it, say it, then try using it yourself.**
 
-## A1 mock exam
+## Ready for a bigger challenge?
 
-![Exam scoring: Listening 20, Reading 15, Grammar and Vocabulary 20, Writing 20, Speaking 25](docs/readme-v11/exam.png)
+The **A1 mock exam** brings several skills together in one attempt. Choose **Variant A or B** and work through the sections.
 
-Practise five skill areas:
+![A1 exam screen with variants A and B, section scores and attempt controls](docs/readme-v11/exam-screen.png)
 
-| Section | Focus |
+**90 minutes · 100 points · pass mark 60**
+
+| Section | Points | Activity |
+| :--- | ---: | :--- |
+| Listening | 20 | Listen to recordings and answer questions. |
+| Reading | 15 | Read texts and choose answers. |
+| Grammar & Vocabulary | 20 | Apply language rules and word knowledge. |
+| Writing | 20 | Complete a form and write a short essay. |
+| Speaking | 25 | Respond aloud and use the assessment criteria. |
+
+Speaking uses teacher or self-assessment against criteria; do not treat it as verified automatic speech scoring. The exam screen also supports continuing an unfinished attempt and viewing attempt history.
+
+After a successful attempt, the application offers a certificate to print or save as PDF.
+
+> **A practice milestone, not an official qualification.** The certificate records a result inside the trainer. It is not accredited proof of A1 proficiency.
+
+## Keep track of your learning
+
+**My progress** displays XP, study streaks, results and exam attempts. Progress stays locally on your device rather than following a user account between devices.
+
+Browser storage uses **`localStorage`**; the code also includes Android-storage support. Moving progress between versions, devices or different launch methods has not been verified. Avoid clearing application data if you want to keep your history.
+
+## Download and run
+
+**[Open Releases →](https://github.com/abdulloh-io/Uzbek-A1-Trainer/releases)**
+
+| Platform | How to start |
 | :--- | :--- |
-| **Listening** | Understanding spoken Uzbek |
-| **Reading** | Understanding written texts |
-| **Grammar** | Applying language rules |
-| **Writing** | Completing written tasks |
-| **Speaking** | Responding to speaking prompts |
+| **Windows** | Extract the complete ZIP and run `OzbekA1.exe`. Keep `app/` and the accompanying DLLs beside it. |
+| **Android** | Download `Ozbek-A1-Trainer.apk` from the repository or release assets, open it and confirm installation. Only install APKs from a source you trust. |
+| **Desktop browser** | Open `app/index.html` from the extracted package. Keep the local resources together so audio and images can load. |
 
-After a successful attempt, the application offers a certificate that can be printed or saved as PDF.
+**Do not run the Windows app from inside the ZIP.** Extract everything first, not just the executable.
 
-> **This is an internal practice certificate, not an official language qualification.** The trainer does not provide accredited certification or guarantee A1 proficiency.
+Local learning content is intended for offline use with its packaged resources. **YouTube videos need an internet connection.**
 
-## Progress and privacy
+<details>
+<summary><strong>Windows files and troubleshooting</strong></summary>
 
-**My progress** displays XP, study streaks, results and exam attempts.
-
-- Browser progress is stored locally using **`localStorage`**.
-- The code also includes support for Android storage.
-- Transfer of progress between versions, launch modes or devices has **not been verified**.
-
-Keep this in mind before replacing an older installation or clearing application/browser data. Do not assume that opening the course in another browser or launcher will show the same history.
-
-## For teachers and study partners
-
-- Use the full-screen launcher for classroom projection.
-- Play a dialogue, hide the translation and practise both roles in pairs.
-- Combine the original Study plan with selected Guided A1 lessons.
-- Use the mock exam as an informal practice activity, not as an accredited assessment.
-- Review the language content before using it for formal teaching or grading.
-
-## Audio and video credits
-
-### Audio
-
-The trial Windows v1.1 package is reported to contain **1,199 MP3 files**. These are **synthetic recordings**, not recordings by native speakers.
-
-Some older audio may no longer match corrected text. The new Guided A1 lessons do not add new audio recordings.
-
-### Video
-
-The Video section embeds **50 videos** from an **Ibrat Farzandlari** playlist using YouTube. Internet access is required. Individual videos have not been separately checked for alignment with the course syllabus.
-
-Third-party videos remain the property of their respective rights holders. Embedding a video does not transfer ownership or grant redistribution rights.
-
-## Technology and project structure
-
-The learning application is written in **HTML, CSS and JavaScript**. The Windows distribution includes a launcher and WebView2 libraries.
-
-### Packaged Windows application
+Keep these together:
 
 ```text
 Windows package/
 ├── OzbekA1.exe
 ├── app/
 │   ├── index.html
-│   └── ... application resources and audio
+│   └── ... local application resources
 ├── Microsoft.Web.WebView2.Core.dll
 ├── Microsoft.Web.WebView2.WinForms.dll
 ├── WebView2Loader.dll
@@ -265,85 +231,100 @@ Windows package/
 └── app.ico
 ```
 
-The packaged application is assembled into a large **`app/index.html`** file.
+If the executable does not start, confirm that the complete archive was extracted and the companion files are present. You can also try `app/index.html` in a desktop browser.
 
-### Development source layout
+The package includes an additional launcher and a full-screen launcher. These scripts are optional ways to start the application, not separate courses.
 
-The development working folder is described as follows; it is **not a guarantee that every file below is included in the distributed ZIP or current repository**:
+</details>
+
+## For teachers and study partners
+
+Try a simple paired activity:
+
+1. Choose a dialogue and listen with the English text visible.
+2. Hide the translation and listen again.
+3. Take one role each and act out the exchange.
+4. Change a name, destination or item and try again.
+
+For structured sessions, combine the Study plan with relevant Guided lessons. Review content before formal teaching or grading, and use the exam as informal practice rather than accredited assessment.
+
+<details>
+<summary><strong>Audio, video and content limitations</strong></summary>
+
+- The supplied description of the Windows package lists **1,199 MP3 files**. The recordings are synthetic, not recordings by native speakers.
+- Some older recordings may not match corrected text.
+- New Guided lessons do not include new audio and have not received confirmed teacher review.
+- Typed-answer matching may reject valid alternatives.
+- The Video section embeds 50 videos from an **Ibrat Farzandlari** playlist. Each video’s fit with the syllabus has not been separately checked.
+- Study-time estimates are planning guidance, not guaranteed outcomes.
+
+Third-party videos remain with their respective rights holders. Embedding does not grant redistribution rights.
+
+</details>
+
+<details>
+<summary><strong>For developers: source layout and build status</strong></summary>
+
+The learning application uses **HTML, CSS and JavaScript**. The Windows package includes a launcher and WebView2 libraries; its learning application is assembled into a large `app/index.html`.
+
+The development working folder is described as:
 
 ```text
 uzbek-a1/
-├── index.html              # Assembled application
+├── index.html
 ├── src/
-│   ├── style.css           # Styles
-│   ├── core.js             # Shared state and helpers
-│   ├── app.js              # Navigation, routes and home
-│   ├── data-*.js           # Learning content
-│   └── views-*.js          # Section screens and logic
-├── assets/                 # Images, logos and other resources
-└── build/                  # Audio-related helper files
+│   ├── style.css
+│   ├── core.js
+│   ├── app.js
+│   ├── data-*.js
+│   └── views-*.js
+├── assets/
+└── build/
 ```
 
-New guided lessons are defined in:
+- `src/data-guided.js` contains guided topics, explanations and examples.
+- `src/views-guided.js` contains lesson screens and exercise logic.
 
-- **`src/data-guided.js`** — topics, explanations and examples.
-- **`src/views-guided.js`** — lesson screens and exercises.
+This describes the development layout, not a guarantee that all files are included in every distribution. A complete, documented and verified source-to-release workflow is still needed. The small archive of changed sources and tests is not a full standalone build project.
 
-> **Build status:** a complete, verified source-to-release build workflow is not yet provided. The small archive of modified sources and tests is not a full standalone build project.
+</details>
 
-## Testing status
+<details>
+<summary><strong>Technical testing: what was checked?</strong></summary>
 
-The following automated Chromium checks were reported for the updated build:
+The release description reports automated Chromium traversal of:
 
-| Area | Reported coverage |
-| :--- | :--- |
-| Original Practice | All **14 sets / 156 questions** traversed |
-| Guided A1 lessons | All **40 lessons / 320 exercises** traversed |
-| Interaction flow | Next-question transitions and result display checked |
+- All **14 original Practice sets / 156 questions**.
+- All **40 Guided lessons / 320 exercises**.
+- Question transitions and result display.
 
-These are **technical interaction checks**, not a linguistic review. They do not establish that every explanation, translation, accepted answer or audio recording is correct. They also do not establish feature parity with the Android APK.
+These are technical interaction checks, not a full language review or proof that every supported platform behaves identically. They do not establish that all translations, explanations, recordings and accepted answers are error-free.
 
-## Known limitations
+</details>
 
-- The new guided lessons are brief and have not received confirmed teacher review.
-- Typed-answer checking may reject valid alternatives.
-- Some older synthetic audio may differ from corrected text.
-- YouTube videos require internet access.
-- The study-time estimate is not a promise of learning outcomes.
-- Certificates are internal practice records only.
-- Progress migration between versions and devices is unverified.
-- A complete, documented and verified rebuild workflow is still needed.
+## Help make the trainer better
 
-## Help and feedback
+Found a confusing explanation or an answer that should be accepted? **[Open an issue](https://github.com/abdulloh-io/Uzbek-A1-Trainer/issues)** and include:
 
-**Windows application does not start?** Extract the complete ZIP, keep the executable beside `app/` and the DLLs, and try again. You can also try opening `app/index.html` in a desktop browser.
+- Your platform and version.
+- The section, lesson and question.
+- What happened and what you expected.
+- A proposed correction or screenshot, if useful.
 
-**Found a language error or a broken exercise?** Please [open an issue](https://github.com/abdulloh-io/Uzbek-A1-Trainer/issues) with:
+For language corrections, a short explanation or reliable reference helps. Please remove personal information from screenshots and logs.
 
-1. Your platform and application version.
-2. The section, lesson and question.
-3. What happened and what you expected.
-4. A screenshot, if useful.
+## Author & licenses
 
-For a language correction, include the proposed wording and a short explanation or reference when possible. Avoid including personal information in screenshots or logs.
+**Oʻzbek tili A1 / Uzbek A1 Trainer**  
+Created by **[abdulloh-io](https://github.com/abdulloh-io)** · © 2026
 
----
-
-## Author & licensing
-
-**Oʻzbek tili A1 / Uzbek A1 Trainer** by **[abdulloh-io](https://github.com/abdulloh-io)** · © 2026
-
-[GitHub profile](https://github.com/abdulloh-io) · [Project repository](https://github.com/abdulloh-io/Uzbek-A1-Trainer) · [Releases](https://github.com/abdulloh-io/Uzbek-A1-Trainer/releases)
-
-Original code and learning materials are offered under separate licenses:
+[GitHub profile](https://github.com/abdulloh-io) · [Repository](https://github.com/abdulloh-io/Uzbek-A1-Trainer) · [Releases](https://github.com/abdulloh-io/Uzbek-A1-Trainer/releases)
 
 - **Code — [MIT](https://github.com/abdulloh-io/Uzbek-A1-Trainer/blob/main/LICENSE).** Keep the copyright and permission notices in all copies or substantial portions of the software.
 - **Learning materials — [CC BY 4.0](https://github.com/abdulloh-io/Uzbek-A1-Trainer/blob/main/LICENSE-CONTENT.md).** Credit **abdulloh-io**, link to the license and indicate any changes. See the linked file for an example credit.
 
-These licenses permit reuse, including commercial reuse, subject to their respective terms. The linked license files are authoritative.
-
-**Third-party videos, libraries, generated audio and artwork are outside these grants.** Check their applicable terms separately before reusing or redistributing them.
+Original contributions may be reused, including commercially, under their respective license terms. Third-party videos, libraries, generated audio and artwork are outside these grants; check their terms separately. The linked license files are authoritative.
 
 ---
 
-**Omad sizga! — Good luck learning Uzbek!**
+<p align="center"><strong>A few words today. A little more confidence tomorrow.</strong><br>Omad sizga! — Good luck learning Uzbek!</p>
