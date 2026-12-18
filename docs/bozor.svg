@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="286" viewBox="0 0 1080 286" font-family="Arial, sans-serif" fill="#fff6e0"><rect width="1080" height="286" rx="24" fill="#082439"/><path d="M0 254Q145 210 318 253V286H24Q0 286 0 262Z" fill="#103d51"/>
-<g transform="translate(42 42)"><path fill="#ffba76" d="M26 76h14v115H26zm155 0h14v115h-14z"/>
-<path fill="#44cdb8" d="M0 54L30 0H190L220 54v12a22 22 0 0 1-44 0 22 22 0 0 1-44 0 22 22 0 0 1-44 0 22 22 0 0 1-44 0 22 22 0 0 1-44 0Z"/>
-<path fill="#fff1d3" d="M44 54L62 0H94L88 54v12a22 22 0 0 1-44 0ZM132 54L126 0H158L176 54v12a22 22 0 0 1-44 0Z"/>
-<path fill="#e58a50" d="M12 144h196v13H12zm16 18h166v38H28z"/>
-<g fill="#ff9961"><circle cx="61" cy="131" r="13"/><circle cx="89" cy="131" r="13"/><circle cx="75" cy="108" r="13"/></g>
-<g fill="#79ddae"><circle cx="133" cy="131" r="13"/><circle cx="161" cy="131" r="13"/><circle cx="147" cy="108" r="13"/></g></g>
-<g font-size="42" font-weight="bold"><rect x="322" y="39" width="480" height="90" rx="32" fill="#19465b"/><path fill="#19465b" d="M323 90l-12 39h58Z"/><text x="363" y="99">Bu qancha turadi?</text>
-<rect x="609" y="155" width="416" height="90" rx="32" fill="#74e1cb"/><path fill="#74e1cb" d="M1024 207l12 38h-58Z"/><text x="658" y="215" fill="#082439">Oʻn ming soʻm.</text></g></svg>
